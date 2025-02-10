@@ -62,7 +62,7 @@ We welcome contributions! Follow the steps below:
 3. **Test your changes locally**.
 4. **Submit a pull request (PR)** and follow the PR template.
 
-For more details, see **[CONTRIBUTING.md](https://github.com/saiyam0211/CVMitra/blob/main/CONTRIBUTING.md)**.
+For more details, see **[CONTRIBUTION.md](https://github.com/saiyam0211/CVMitra/blob/main/CONTRIBUTION.md)**.
 
 ---
 
@@ -79,7 +79,7 @@ Want to suggest a feature? **Open an issue** in the GitHub repository!
 
 ## ❓ FAQs
 ### 1. How do I contribute to the project?
-Check out **[CONTRIBUTING.md](https://github.com/saiyam0211/CVMitra/blob/main/CONTRIBUTING.md)** for guidelines.
+Check out **[CONTRIBUTION.md](https://github.com/saiyam0211/CVMitra/blob/main/CONTRIBUTION.md)** for guidelines.
 
 ### 2. Can I use CVMitra offline?
 Yes! Since it’s a web-based app, you can run it locally without an internet connection.
